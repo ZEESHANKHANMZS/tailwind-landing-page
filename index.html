@@ -1,0 +1,1659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>tailwind-landing-page</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- navbar start -->
+<nav class="mt-3 ml-0 sm:ml-13 mx-6 flex items-center justify-between mr-10">
+
+  <!-- Left side -->
+  <div class="flex items-center gap-2">
+
+    <i class="ri-tailwind-css-fill text-3xl" style="color: rgb(0, 179, 255);"></i>
+
+    <h1 class="text-2xl font-medium">tailwindcss</h1>
+
+    <span class="text-xs bg-gray-200 px-3 py-1 rounded-xl flex items-center">
+      v4.3
+    </span>
+
+  </div>
+
+  <!-- Right side -->
+  <div class="flex items-center  gap-6 text-gray-600 mb-1 text-sm font-medium">
+    <div class="hidden sm:flex items-center gap-2 px-3 py-1 bg-gray-100 rounded-lg cursor-pointer">
+    <i class="ri-search-line text-gray-500"></i>
+    <span class="text-xs text-gray-500 font-mono">Ctrl K</span>
+</div>
+    <a href="" class="hidden sm:block hover:text-black">Docs</a>
+    <a href="" class="hidden sm:block hover:text-black">Blog</a>
+    <a href="" class="hidden sm:block hover:text-black">Showcase</a>
+    <a href="" class="hidden sm:block hover:text-black">Partners</a>
+    <a href="" class="hidden sm:block border border-dotted border-blue-300 bg-blue-100 px-3 text-blue-900 hover:text-black">Plus</a>
+    <i class="ri-more-2-fill text-2xl sm:hidden cursor-pointer"></i>
+    
+    <i class="hidden sm:block ri-github-fill text-2xl text-gray-400 hover:text-black cursor-pointer"></i>
+
+  </div>
+
+</nav>
+    <hr class="text-gray-200">
+
+
+<!-- navbar end -->
+
+<!-- hero section start -->
+
+<div class="">
+    <p class="tracking-tighter ml-0 sm:ml-13 mt-20 text-gray-300 font-mono">
+        text-8xl text-gray-950 tracking-tighter text-balance
+    </p>
+    <hr class="text-gray-200">
+
+    <h1 class="ml-0 sm:ml-13 text-4xl tracking-tighter sm:text-8xl">Rapidly build modern websites <br> without ever leaving your HTML.</h1>
+    <hr class="text-gray-200">
+    <p class="tracking-tighter ml-0 sm:ml-13 mt-5 text-sm text-gray-300 font-mono">
+        text-lg text-gray-950 font-medium
+    </p>
+    <hr class="text-gray-200">
+    <h3 class="ml-0 sm:ml-13 text-xl font-semibold">A utility-first CSS framework packed with classes like <span class="text-blue-400">flex</span>, <span class="text-blue-400">pt-4</span>, <span class="text-blue-400">text-center</span> and <br> <span class="text-blue-400">rotate-90</span> that can be composed to build any design, directly in your markup.</h3>
+    <hr class="text-gray-200">
+    <br class="">
+    <hr class="mt-4 text-gray-200">
+   
+    
+<!-- Pehle wala code: -->
+
+
+<!-- Badla hua code: -->
+<div class="flex flex-col sm:flex-row gap-4 ml-1 sm:ml-13">
+    <button class="text-sm rounded-4xl items-center bg-black text-white px-6 py-3 font-sans font-bold">Get started</button>
+    <hr class="sm:hidden border-gray-200">
+    <div class="relative w-full sm:w-80">
+        <i class="ri-search-line absolute left-3 top-1/2 -translate-y-1/2 text-gray-500"></i>
+        <input placeholder="Quick search" type="text" class="w-full border border-gray-300 rounded-4xl px-5 py-2 pl-10 pr-4">
+    </div>
+
+</div>
+    <hr class=" text-gray-200">
+
+</div>
+
+    <hr class="mt-23 text-gray-200">
+    <!-- hero section end -->
+
+    <!-- card section start -->            <!-- card section start -->                     <!-- card section start --> 
+
+<div class="flex flex-col md:flex-row gap-0 mt-20 mx-6 sm:ml-13">
+  
+  <div class="bg-gray-900 rounded-2xl md:rounded-r-none p-6 w-full md:w-1/2">
+    
+    <div class="flex gap-2 mb-4">
+      <span class="w-3 h-3 rounded-full bg-red-500"></span>
+      <span class="w-3 h-3 rounded-full bg-yellow-400"></span>
+      <span class="w-3 h-3 rounded-full bg-green-500"></span>
+    </div>
+
+    <pre class="text-sm font-mono leading-7 overflow-x-auto"><code><span class="text-white">&lt;div class=</span><span class="text-sky-400">"flex flex-col items-center gap-6 p-7 md:flex-row md:gap-8 rounded-2xl"</span><span class="text-white">&gt;</span>
+  <span class="text-white">&lt;div&gt;</span>
+    <span class="text-white">&lt;img class=</span><span class="text-sky-400">"size-48 shadow-xl rounded-md"</span> <span class="text-white">alt=</span><span class="text-sky-400">""</span> <span class="text-white">src=</span><span class="text-sky-400">"/img/cover.png"</span> <span class="text-white">/&gt;</span>
+  <span class="text-white">&lt;/div&gt;</span>
+  <span class="text-white">&lt;div class=</span><span class="text-sky-400">"flex items-center md:items-start"</span><span class="text-white">&gt;</span>
+    <span class="text-white">&lt;span class=</span><span class="text-sky-400">"text-2xl font-medium"</span><span class="text-white">&gt;Class Warfare&lt;/span&gt;</span>
+    <span class="text-white">&lt;span class=</span><span class="text-sky-400">"font-medium text-sky-500"</span><span class="text-white">&gt;The Anti-Patterns&lt;/span&gt;</span>
+    <span class="text-white">&lt;span class=</span><span class="text-sky-400">"gap-2 font-medium text-gray-600"</span><span class="text-white">&gt;</span>
+      <span class="text-white">&lt;span&gt;No. 4&lt;/span&gt;</span>
+      <span class="text-white">&lt;span&gt;·&lt;/span&gt;</span>
+      <span class="text-white">&lt;span&gt;2025&lt;/span&gt;</span>
+    <span class="text-white">&lt;/span&gt;</span>
+  <span class="text-white">&lt;/div&gt;</span>
+<span class="text-white">&lt;/div&gt;</span></code></pre>
+  </div>
+
+  
+  <div class="bg-white border border-gray-200 rounded-2xl md:rounded-l-none flex items-center justify-center p-10 w-full md:w-1/2">
+    <div class="flex flex-col items-center gap-4 p-6 rounded-2xl shadow-lg w-full max-w-sm">
+      
+      <div class="w-full rounded-xl overflow-hidden relative">
+        <div class="bg-gray-800 p-2 rounded-xl flex gap-1">
+            <img src="src/Images/anti-peram-image.png" alt="">
+        </div>
+        <div class="absolute top-3 left-3 right-3 flex justify-between text-white text-xs font-mono">
+          <span>The Anti-Patterns</span>
+          <span>No. 4</span>
+        </div>
+      </div>
+
+      <div class="w-full">
+        <h2 class="text-2xl font-semibold text-gray-900">Class Warfare</h2>
+        <p class="text-sky-500 font-medium">The Anti-Patterns</p>
+        <p class="text-gray-500 text-sm">No. 4 · 2025</p>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+<hr class="mt-2 text-gray-200">
+<p class="ml-4 text-gray-200 md:ml-13 mt-40 md:text-sm">text-4xltext-gray-950tracking-tighter text-balance</p>
+<hr class=" text-gray-200">
+<h1 class="ml-4 font-medium text-3xl font md:ml-13 tracking-tighter md:text-4xl md:font-medium" >
+    Supported by the best.
+</h1>
+<hr class=" text-gray-200">
+<p class="ml-4 text-gray-300 md:ml-13 md:mt-5 md:text-sm">text-base text-gray-950</p>
+<hr class=" text-gray-200">
+<p class="md:ml-13 md:text-lg text-gray-700 tracking-tight ml-4">Tailwind is supported by incredible partners and sponsors who make it possible for a team of <br>
+talented designers and engineers to maintain the framework full-time.</p>
+<hr class=" text-gray-200">
+<br>
+<hr class="mt-4 text-gray-200">
+<button class="text-white bg-black rounded-4xl py-2 px-4 font-semibold md:ml-13 ml-3">Become a sponsor→</button>
+<hr class=" text-gray-200">
+<br>
+<hr class="mt-9 text-gray-200">
+
+
+    <!-- card section end -->
+     
+    <!-- logo section start -->
+
+    <section class="w-full  border-l border-gray-200">
+  <div class="grid grid-cols-2 sm:grid-cols-4">
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  hover:bg-gray-50 transition-colors">
+      <span class="flex items-center gap-2 text-xl font-bold text-black tracking-tight">
+        <svg class="w-7 h-7" viewBox="0 0 30 34" fill="currentColor"><path d="M25.7 7.9c0-.1-.1-.2-.3-.2-.1 0-2.4-.2-2.4-.2l-1.7-1.7c-.2-.2-.5-.1-.6-.1l-.8.3C19.4 5.1 18.9 5 18.3 5c-1.9 0-2.8 1.2-3.1 2.4-.7.2-1.5.5-2.1.7-.7.2-1.3.5-1.9.7l-.2-.2C10.4 8 9.7 8 9.1 8.3c-1.2.5-1.8 1.9-2 3l-2.3.7C4.3 12.2 4 12.5 4 13l-1.2 13.5c0 .3.2.5.5.5H24l1.9-18.9c0-.1 0-.2-.2-.2z"/></svg>
+        shopify
+      </span>
+    </div>
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  hover:bg-gray-50 transition-colors">
+      <span class="text-2xl font-extrabold tracking-widest text-black">MUX</span>
+    </div>
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  hover:bg-gray-50 transition-colors">
+      <span class="flex items-center gap-2 text-xl font-bold text-black">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="9" opacity="0.2"/><circle cx="12" cy="12" r="5"/></svg>
+        clerk
+      </span>
+    </div>
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  hover:bg-gray-50 transition-colors">
+      <span class="text-xl font-bold text-black leading-tight text-center">Syn<br>tax.</span>
+    </div>
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  hover:bg-gray-50 transition-colors">
+      <span class="flex items-center gap-2 text-lg font-semibold text-black">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18M3 9h18"/></svg>
+        Google AI Studio
+      </span>
+    </div>
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  hover:bg-gray-50 transition-colors">
+      <span class="flex items-center gap-2 text-xl font-bold text-black">
+        <svg class="w-6 h-5" viewBox="0 0 28 12" fill="currentColor"><circle cx="2" cy="6" r="2"/><circle cx="9" cy="2" r="2"/><circle cx="9" cy="10" r="2"/><circle cx="16" cy="6" r="2"/><circle cx="23" cy="2" r="2"/><circle cx="23" cy="10" r="2"/></svg>
+        Nutrient
+      </span>
+    </div>
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  hover:bg-gray-50 transition-colors">
+      <span class="flex items-center gap-2 text-xl font-bold text-black">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm0 18c-4.4 0-8-3.6-8-8s3.6-8 8-8 8 3.6 8 8-3.6 8-8 8z"/><path d="M12 7c-2.8 0-5 2.2-5 5s2.2 5 5 5 5-2.2 5-5-2.2-5-5-5z" opacity="0.4"/></svg>
+        mintlify
+      </span>
+    </div>
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  hover:bg-gray-50 transition-colors">
+      <span class="flex items-center gap-2 text-xl font-bold text-black">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="5"/></svg>
+        CodeRabbit
+      </span>
+    </div>
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  hover:bg-gray-50 transition-colors">
+      <span class="text-2xl font-bold text-black tracking-tight">Resend</span>
+    </div>
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  bg-gray-100">
+      <span class="flex items-center gap-2 text-2xl font-extrabold text-black">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l2 2 8-4 8 4 2-2L12 2zm0 5L5 11l1.5 1.5L12 10l5.5 2.5L19 11l-7-4zm-7 8l7 4 7-4-1.5-1.5L12 16l-5.5-2.5L5 15z"/></svg>
+        Fin
+      </span>
+    </div>
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  hover:bg-gray-50 transition-colors">
+      <span class="flex items-center gap-2 text-xl font-bold text-black">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="8" height="12" rx="1"/><rect x="14" y="6" width="8" height="12" rx="1"/></svg>
+        momentic
+      </span>
+    </div>
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  hover:bg-gray-50 transition-colors">
+      <span class="flex items-center gap-2 text-xl font-bold text-black">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.5 7.5H22l-6 4.5 2.5 8L12 18l-6.5 4 2.5-8L2 9.5h6.5z"/></svg>
+        greptile
+      </span>
+    </div>
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  hover:bg-gray-50 transition-colors">
+      <span class="text-2xl font-black tracking-widest text-transparent" style="-webkit-text-stroke:1.5px #111">KIRO</span>
+    </div>
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  hover:bg-gray-50 transition-colors">
+      <span class="flex items-center gap-2 text-xl font-bold text-black">
+        <svg class="w-5 h-5" viewBox="0 0 20 20" fill="currentColor" style="transform:rotate(-30deg)"><rect x="1" y="6" width="4" height="14"/><rect x="8" y="1" width="4" height="19"/><rect x="15" y="8" width="4" height="12"/></svg>
+        Sanity
+      </span>
+    </div>
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  hover:bg-gray-50 transition-colors">
+      <span class="flex flex-col items-center gap-0 text-black">
+        <span class="text-[10px] font-medium tracking-wide opacity-60">ActiveCampaign ›</span>
+        <span class="flex items-center gap-2 text-xl font-bold">
+          <svg class="w-7 h-5" viewBox="0 0 30 18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M0 9 Q5 1 10 9 Q15 1 20 9 Q25 1 30 9"/></svg>
+          Postmark
+        </span>
+      </span>
+    </div>
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  hover:bg-gray-50 transition-colors">
+      <span class="flex items-center gap-2 text-xl font-bold text-black">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 20h20L12 2z"/></svg>
+        Vercel
+      </span>
+    </div>
+
+  </div>
+</section>
+
+<!-- Section 2 -->
+<section class="w-full bg-white border-t border-l border-gray-200">
+  <div class="grid grid-cols-2 sm:grid-cols-4">
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  hover:bg-gray-50 transition-colors">
+      <span class="flex items-center gap-2 text-xl font-bold text-black">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 6v6l4 2" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="2"/></svg>
+        Railway
+      </span>
+    </div>
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  hover:bg-gray-50 transition-colors">
+      <span class="flex items-center gap-2 text-xl font-bold text-black">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M3 3l4 11 5-8 5 8 4-11z"/></svg>
+        supabase
+      </span>
+    </div>
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  hover:bg-gray-50 transition-colors">
+      <span class="flex items-center gap-2 text-xl font-bold text-black">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm5.7 4.3L4.3 19.7A8 8 0 0119.7 6.3zM4.3 4.3A8 8 0 0119.7 17.7L4.3 4.3z"/></svg>
+        SerpApi
+      </span>
+    </div>
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  hover:bg-gray-50 transition-colors">
+      <span class="text-2xl font-black italic text-black">bolt<span class="text-base font-normal not-italic">.new</span></span>
+    </div>
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  hover:bg-gray-50 transition-colors">
+      <span class="text-2xl font-black text-black" style="background:linear-gradient(135deg,#000,#444);-clip:text;-webkit-text-fill-color:transparent">▼0</span>
+    </div>
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  bg-gray-100">
+      <span class="flex items-center gap-2 text-xl font-bold text-black">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h7v7H4zm9 0h7v7h-7zM4 13h7v7H4zm9 0h7v7h-7z" opacity="0.6"/></svg>
+        base ui
+      </span>
+    </div>
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  hover:bg-gray-50 transition-colors">
+      <span class="flex items-center gap-2 text-xl font-bold tracking-widest text-black">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm0 18c-4.4 0-8-3.6-8-8s3.6-8 8-8 8 3.6 8 8-3.6 8-8 8z"/><path d="M12 7l5 10H7z"/></svg>
+        CURSOR
+      </span>
+    </div>
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  hover:bg-gray-50 transition-colors">
+      <span class="flex items-center gap-2 text-xl font-bold text-black">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l10 8-10 8L2 10z"/></svg>
+        Profound
+      </span>
+    </div>
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  hover:bg-gray-50 transition-colors">
+      <span class="flex items-center gap-2 text-xl font-bold text-black">
+        <svg class="w-6 h-6" viewBox="0 0 28 20" fill="currentColor"><path d="M0 0l7 20 5-13 5 13 7-20h-5l-2 7-3-7h-4l-3 7-2-7z"/></svg>
+        Webflow
+      </span>
+    </div>
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  hover:bg-gray-50 transition-colors">
+      <span class="text-xl font-medium italic text-black">imagekit.io</span>
+    </div>
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  hover:bg-gray-50 transition-colors">
+      <span class="flex items-center gap-2 text-xl font-bold text-black">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/><text x="12" y="16.5" text-anchor="middle" font-size="10" font-weight="bold" fill="white">N</text></svg>
+        namespace
+      </span>
+    </div>
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  hover:bg-gray-50 transition-colors">
+      <span class="flex items-center gap-2 text-xl font-bold text-black">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+        Lovable
+      </span>
+    </div>
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  hover:bg-gray-50 transition-colors">
+      <span class="flex items-center gap-2 text-xl font-bold text-black">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+        Unblocked
+      </span>
+    </div>
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10 min-h-110px hover:bg-gray-50 transition-colors">
+      <span class="flex items-center gap-2 text-xl font-bold text-black">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L3 7l1.5 9L12 22l7.5-6L21 7z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 5l6 3.5-1.2 7L12 19l-4.8-3.5L6 8.5z"/></svg>
+        auth0
+      </span>
+    </div>
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  hover:bg-gray-50 transition-colors">
+      <span class="flex items-center gap-2 text-xl font-bold text-black">
+        <svg class="w-7 h-5" viewBox="0 0 32 18" fill="currentColor"><path d="M0 3h6M0 9h6M0 15h6M8 0h6M8 6h6M8 12h6M8 18h6M16 3h6M16 9h6M16 15h6M24 0h6M24 6h6M24 12h6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+        PostHog
+      </span>
+    </div>
+
+    <div class="flex items-center justify-center border-b border-r border-gray-200 px-6 py-10  hover:bg-gray-50 transition-colors">
+      <span class="flex items-center gap-2 text-xl font-bold text-black">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="12" rx="10" ry="4.5"/><ellipse cx="12" cy="12" rx="10" ry="4.5" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4.5" transform="rotate(120 12 12)"/></svg>
+        Polar
+      </span>
+    </div>
+
+  </div>
+</section>
+
+    <!-- logo section end -->
+
+<p class="mt-40 ml-3 text-lg md:text-sm text-gray-300 md:ml-13">text-4xl&nbsp;text-gray-950&nbsp;tracking-tighter&nbsp;text-balance</p>
+<hr class="text-gray-200">
+<h1 class="ml-3 text-3xl font-semibold md:text-4xl tracking-tighter md:ml-12 ">Built for the modern web.</h1>
+<hr class="text-gray-200">
+<p class="mt-4 text-gray-300 ml-3 text-lg md:ml-13 md:text-sm">text-base &nbsp; text-gray-950</p>
+<hr class="text-gray-200">
+<p class="text-gary-900 ml-3 text-lg md:ml-13 ">Tailwind is unapologetically modern, and takes advantage of all the latest and greatest CSS <br>features to make the developer experience as enjoyable as possible.</p>
+<hr class="text-gray-200">
+<!-- house section start -->
+ <br>
+<hr class=" mt-10 text-gray-200">
+
+
+<section class="w-full bg-white px-8 py-12 h-1/12">
+  <div class="max-w-3xl flex items-start gap-6">
+    <div class="shrink-0">
+      <svg class="w-16 h-16 text-gray-800" viewBox="0 0 80 60" fill="none" stroke="currentColor" stroke-width="2.5">
+        <rect x="8" y="20" width="50" height="32" rx="3"/>
+        <rect x="16" y="12" width="50" height="32" rx="3" fill="white" stroke="currentColor"/>
+        <rect x="24" y="4" width="50" height="32" rx="3" fill="white" stroke="currentColor"/>
+      </svg>
+    </div>
+    <div>
+      <h2 class="text-2xl font-bold text-gray-900 mb-2">Responsive design</h2>
+      <p class="text-gray-500 text-base leading-relaxed">
+        Okay, it's not exactly cutting edge, but just throw a screen size in front of literally any
+        utility to apply it at a specific breakpoint.
+      </p>
+    </div>
+  </div>
+</section>
+
+<div class="w-full border-t border-gray-200"></div>
+
+<section class="w-full bg-gray-100 px-6 py-0">
+
+  <div class="flex border-b border-gray-200 text-xs font-mono text-gray-400 bg-gray-100">
+    <span class="px-4 py-3 text-gray-600">Mobile</span>
+    <span class="px-4 py-3 border-l border-gray-200">sm</span>
+    <span class="px-4 py-3 border-l border-gray-200">md</span>
+    <span class="px-4 py-3 border-l border-gray-200">lg</span>
+    <span class="flex-1 border-l border-gray-200 px-4 py-3 text-right">xl</span>
+  </div>
+
+  <div class="bg-white rounded-xl overflow-hidden shadow-sm my-6 max-w-2xl">
+
+    <div class="flex gap-1 overflow-hidden h-36">
+      <img
+        src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=500&q=80"
+        class="w-1/2 object-cover shrink-0"
+        alt="Beach house exterior"
+      />
+      <img
+        src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=300&q=80"
+        class="w-1/4 object-cover shrink-0"
+        alt="Outdoor dining"
+      />
+      <img
+        src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=300&q=80"
+        class="w-1/4 object-cover shrink-0"
+        alt="Interior"
+      />
+    </div>
+
+    <div class="p-5">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <p class="text-sm text-gray-500 mb-1">Entire house</p>
+          <h3 class="text-2xl font-bold text-gray-900">Beach House on Lake Huron</h3>
+        </div>
+        <button class="shrink-0 bg-pink-500 hover:bg-pink-600 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors">
+          Check availability
+        </button>
+      </div>
+
+      <div class="flex items-center gap-2 mt-3 text-sm">
+        <span class="text-yellow-400">★</span>
+        <span class="font-semibold text-gray-800">2.66</span>
+        <span class="text-gray-400">(128 reviews)</span>
+        <span class="text-gray-300">·</span>
+        <span class="text-pink-500 font-medium">Bayfield, ON</span>
+      </div>
+
+      <p class="mt-3 text-sm text-gray-500 leading-relaxed">
+        This sunny and spacious room is for those traveling light and looking for a comfy and cozy place to lay their head for a night...
+      </p>
+
+      <button class="mt-3 text-sm font-semibold text-pink-500 hover:text-pink-600 transition-colors">
+        Show more
+      </button>
+    </div>
+  </div>
+
+</section>
+
+<!-- house section end -->
+ <br>
+<hr class=" mt-10 text-gray-200">
+<!-- filter and dark mood section start -->
+
+
+
+<div class="flex flex-col lg:flex-row w-full min-h-screen">
+
+  <div class="flex-1 flex flex-col border border-gray-200 rounded-2xl m-3 overflow-hidden">
+    <div class="p-8">
+      <div class="flex items-start gap-5">
+        <svg class="w-16 h-16 shrink-0 text-gray-800" viewBox="0 0 80 60" fill="none" stroke="currentColor" stroke-width="2.5">
+          <rect x="8" y="20" width="50" height="32" rx="3"/>
+          <rect x="16" y="12" width="50" height="32" rx="3" fill="white" stroke="currentColor"/>
+          <rect x="24" y="4" width="50" height="32" rx="3" fill="white" stroke="currentColor"/>
+        </svg>
+        <div>
+          <h2 class="text-2xl font-bold text-gray-900 mb-2">Filters</h2>
+          <p class="text-gray-500 text-base leading-relaxed">
+            What's a website these days without a few backdrop blurs? Keep
+            stacking filters until your designer asks you to please, please stop.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex-1 bg-gray-100 mx-4 mb-4 rounded-xl p-6 flex flex-col gap-4">
+      <div class="flex justify-between text-xs font-mono text-gray-400 px-2">
+        <span>blur-sm</span>
+        <span>brightness</span>
+      </div>
+      <div class="flex gap-4">
+        <div class="flex-1 rounded-lg overflow-hidden h-64 bg-gray-200">
+          <img
+            src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=400&q=80"
+            class="w-full h-full object-cover blur-sm"
+            alt="blur demo"
+          />
+        </div>
+        <div class="flex-1 rounded-lg overflow-hidden h-64 bg-white border border-gray-200">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="flex-1 flex flex-col border border-gray-200 rounded-2xl m-3 overflow-hidden">
+    <div class="p-8">
+      <div class="flex items-start gap-5">
+        <svg class="w-16 h-16 shrink-0 text-gray-800" viewBox="0 0 80 60" fill="none" stroke="currentColor" stroke-width="2">
+          <ellipse cx="28" cy="32" rx="18" ry="10"/>
+          <ellipse cx="28" cy="28" rx="18" ry="10" fill="white" stroke="currentColor"/>
+          <ellipse cx="52" cy="32" rx="18" ry="10"/>
+          <ellipse cx="52" cy="28" rx="18" ry="10" fill="white" stroke="currentColor"/>
+        </svg>
+        <div>
+          <h2 class="text-2xl font-bold text-gray-900 mb-2">Dark mode</h2>
+          <p class="text-gray-500 text-base leading-relaxed">
+            If you're not a fan of burning your retinas, just stick
+            <code class="bg-gray-100 text-gray-700 px-1.5 py-0.5 rounded text-sm font-mono">dark:</code>
+            in front of any color to apply it in dark mode.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex-1 bg-gray-100 mx-4 mb-4 rounded-xl overflow-hidden relative flex items-start justify-center pt-6">
+
+      <div class="w-72 bg-gray-900 rounded-3xl shadow-2xl overflow-hidden">
+        <div class="flex items-center justify-between px-5 pt-5 pb-3">
+          <img
+            src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=80&q=80"
+            class="w-10 h-10 rounded-full object-cover"
+            alt="avatar"
+          />
+          <svg class="w-6 h-6 text-gray-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6 6 0 10-12 0v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"/>
+          </svg>
+        </div>
+
+        <div class="text-center px-5 py-4">
+          <p class="text-gray-500 text-xs tracking-widest uppercase mb-2">Balance</p>
+          <p class="text-white text-3xl font-bold">$20,568.72 <span class="text-2xl font-semibold text-gray-300">CAD</span></p>
+        </div>
+
+        <div class="flex items-center gap-0 px-5 pb-5 relative">
+          <button class="flex-1 bg-gray-800 text-white font-semibold py-3 rounded-full text-sm">Send</button>
+          <div class="absolute left-1/2 -translate-x-1/2 w-9 h-9 bg-blue-500 rounded-full flex items-center justify-center z-10 shadow-lg">
+            <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M7 16l-4-4m0 0l4-4m-4 4h18M17 8l4 4m0 0l-4 4"/></svg>
+          </div>
+          <button class="flex-1 bg-gray-700 text-white font-semibold py-3 rounded-full text-sm">Request</button>
+        </div>
+
+        <div class="flex border-t border-gray-700">
+          <div class="flex-1 px-5 py-4 border-r border-gray-700">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="text-lg">🇨🇦</span>
+              <span class="text-white font-semibold text-sm">CAD</span>
+            </div>
+            <p class="text-gray-500 text-xs tracking-widest mb-1">····94823</p>
+            <p class="text-white font-bold text-lg">$14,689.24</p>
+          </div>
+          <div class="flex-1 px-5 py-4">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="text-lg">🇺🇸</span>
+              <span class="text-white font-semibold text-sm">USD</span>
+            </div>
+            <p class="text-gray-500 text-xs tracking-widest mb-1">····16479</p>
+            <p class="text-white font-bold text-lg">$364.28</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="absolute top-0 left-1/2 -translate-x-1/2 w-0.5 h-12 bg-blue-500"></div>
+    </div>
+  </div>
+
+</div>
+
+<!-- filter and dark mood section end -->
+
+ <br>
+<hr class=" mt-10 text-gray-200">
+<!-- color section start -->
+
+
+<section class="bg-white py-16 px-4 sm:px-6 lg:px-12">
+  <div class="max-w-7xl mx-auto">
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+
+      <div class="border border-gray-200 rounded-2xl p-8">
+        <div class="flex items-start gap-5 mb-4">
+          <div class="shrink-0">
+            <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="6" y="14" width="44" height="30" rx="4" stroke="#d1d5db" stroke-width="2" fill="none"/>
+              <rect x="10" y="18" width="36" height="22" rx="2" stroke="#d1d5db" stroke-width="1.5" fill="none"/>
+              <path d="M16 26 L22 30 L16 34" stroke="#9ca3af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <line x1="26" y1="34" x2="40" y2="34" stroke="#9ca3af" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <h2 class="text-2xl font-semibold text-gray-900 mb-2">CSS variables</h2>
+            <p class="text-gray-500 text-base leading-relaxed">
+              Customizing your theme is as simple as creating a few CSS variables.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-6 rounded-xl overflow-hidden bg-gray-900">
+          <div class="flex items-center gap-1.5 px-4 py-3 border-b border-gray-800">
+            <span class="w-3 h-3 rounded-full bg-red-500"></span>
+            <span class="w-3 h-3 rounded-full bg-yellow-400"></span>
+            <span class="w-3 h-3 rounded-full bg-green-500"></span>
+          </div>
+          <pre class="text-sm px-5 py-5 overflow-x-auto leading-6 font-mono"><code><span class="text-sky-400">@theme</span> <span class="text-gray-300">{</span>
+  <span class="text-sky-300">--font-sans</span><span class="text-gray-300">:</span> <span class="text-amber-300">"Inter"</span><span class="text-gray-300">, sans-serif;</span>
+  <span class="text-sky-300">--font-mono</span><span class="text-gray-300">:</span> <span class="text-amber-300">"IBM Plex Mono"</span><span class="text-gray-300">, monospace;</span>
+
+  <span class="text-sky-300">--text-tiny</span><span class="text-gray-300">: 0.625rem;</span>
+  <span class="text-sky-300">--text-tiny--line-height</span><span class="text-gray-300">: 1.5rem;</span>
+
+  <span class="text-sky-300">--color-mint-100</span><span class="text-gray-300">: oklch(0.97 0.15 145);</span>
+  <span class="text-sky-300">--color-mint-200</span><span class="text-gray-300">: oklch(0.92 0.18 145);</span>
+  <span class="text-sky-300">--color-mint-300</span><span class="text-gray-300">: oklch(0.85 0.22 145);</span>
+  <span class="text-sky-300">--color-mint-400</span><span class="text-gray-300">: oklch(0.78 0.25 145);</span>
+  <span class="text-sky-300">--color-mint-500</span><span class="text-gray-300">: oklch(0.70 0.28 145);</span>
+  <span class="text-sky-300">--color-mint-600</span><span class="text-gray-300">: oklch(0.63 0.30 145);</span>
+  <span class="text-sky-300">--color-mint-700</span><span class="text-gray-300">: oklch(0.56 0.32 145);</span>
+  <span class="text-sky-300">--color-mint-800</span><span class="text-gray-300">: oklch(0.48 0.35 145);</span>
+  <span class="text-sky-300">--color-mint-900</span><span class="text-gray-300">: oklch(0.40 0.37 145);</span>
+<span class="text-gray-300">}</span></code></pre>
+        </div>
+      </div>
+
+      <div class="border border-gray-200 rounded-2xl p-8">
+        <div class="flex items-start gap-5 mb-4">
+          <div class="shrink-0">
+            <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <polygon points="28,8 48,20 48,36 28,48 8,36 8,20" stroke="#d1d5db" stroke-width="2" fill="none"/>
+              <polygon points="28,14 42,22 42,34 28,42 14,34 14,22" stroke="#d1d5db" stroke-width="1.5" fill="none"/>
+              <polygon points="28,20 36,25 36,33 28,38 20,33 20,25" stroke="#d1d5db" stroke-width="1" fill="none"/>
+            </svg>
+          </div>
+          <div>
+            <h2 class="text-2xl font-semibold text-gray-900 mb-2">P3 colors</h2>
+            <p class="text-gray-500 text-base leading-relaxed">
+              The color palette now uses more vibrant wide gamut colors without you needing to understand what any of that even means.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-6 overflow-x-auto">
+          <div class="min-w-2xl">
+            <div class="flex mb-1">
+              <div class="w-10 shrink-0"></div>
+              <div class="flex flex-1 gap-0.5">
+                <div class="flex-1 text-center text-[10px] text-gray-400 font-medium" style="writing-mode: vertical-rl; transform: rotate(180deg); height: 48px; display: flex; align-items: center; justify-content: center;">red</div>
+                <div class="flex-1 text-center text-[10px] text-gray-400 font-medium" style="writing-mode: vertical-rl; transform: rotate(180deg); height: 48px; display: flex; align-items: center; justify-content: center;">orange</div>
+                <div class="flex-1 text-center text-[10px] text-gray-400 font-medium" style="writing-mode: vertical-rl; transform: rotate(180deg); height: 48px; display: flex; align-items: center; justify-content: center;">amber</div>
+                <div class="flex-1 text-center text-[10px] text-gray-400 font-medium" style="writing-mode: vertical-rl; transform: rotate(180deg); height: 48px; display: flex; align-items: center; justify-content: center;">yellow</div>
+                <div class="flex-1 text-center text-[10px] text-gray-400 font-medium" style="writing-mode: vertical-rl; transform: rotate(180deg); height: 48px; display: flex; align-items: center; justify-content: center;">lime</div>
+                <div class="flex-1 text-center text-[10px] text-gray-400 font-medium" style="writing-mode: vertical-rl; transform: rotate(180deg); height: 48px; display: flex; align-items: center; justify-content: center;">green</div>
+                <div class="flex-1 text-center text-[10px] text-gray-400 font-medium" style="writing-mode: vertical-rl; transform: rotate(180deg); height: 48px; display: flex; align-items: center; justify-content: center;">emerald</div>
+                <div class="flex-1 text-center text-[10px] text-gray-400 font-medium" style="writing-mode: vertical-rl; transform: rotate(180deg); height: 48px; display: flex; align-items: center; justify-content: center;">teal</div>
+                <div class="flex-1 text-center text-[10px] text-gray-400 font-medium" style="writing-mode: vertical-rl; transform: rotate(180deg); height: 48px; display: flex; align-items: center; justify-content: center;">cyan</div>
+                <div class="flex-1 text-center text-[10px] text-gray-400 font-medium" style="writing-mode: vertical-rl; transform: rotate(180deg); height: 48px; display: flex; align-items: center; justify-content: center;">sky</div>
+              </div>
+            </div>
+
+          
+            <div class="flex items-center gap-0.5 mb-0.5">
+              <div class="w-10 shrink-0 text-xs text-gray-400 font-medium">950</div>
+              <div class="flex flex-1 gap-0.5">
+                <div class="flex-1 h-7 rounded-sm" style="background:#450a0a"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#431407"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#451a03"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#422006"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#1a2e05"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#052e16"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#022c22"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#042f2e"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#083344"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#082f49"></div>
+              </div>
+            </div>
+            <div class="flex items-center gap-0.5 mb-0.5">
+              <div class="w-10 shrink-0 text-xs text-gray-400 font-medium">900</div>
+              <div class="flex flex-1 gap-0.5">
+                <div class="flex-1 h-7 rounded-sm" style="background:#7f1d1d"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#7c2d12"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#78350f"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#713f12"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#365314"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#14532d"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#064e3b"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#134e4a"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#164e63"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#0c4a6e"></div>
+              </div>
+            </div>
+            <div class="flex items-center gap-0.5 mb-0.5">
+              <div class="w-10 shrink-0 text-xs text-gray-400 font-medium">800</div>
+              <div class="flex flex-1 gap-0.5">
+                <div class="flex-1 h-7 rounded-sm" style="background:#991b1b"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#9a3412"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#92400e"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#854d0e"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#3f6212"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#166534"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#065f46"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#115e59"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#155e75"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#075985"></div>
+              </div>
+            </div>
+            <div class="flex items-center gap-0.5 mb-0.5">
+              <div class="w-10 shrink-0 text-xs text-gray-400 font-medium">700</div>
+              <div class="flex flex-1 gap-0.5">
+                <div class="flex-1 h-7 rounded-sm" style="background:#b91c1c"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#c2410c"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#b45309"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#a16207"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#4d7c0f"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#15803d"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#047857"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#0f766e"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#0e7490"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#0369a1"></div>
+              </div>
+            </div>
+            <div class="flex items-center gap-0.5 mb-0.5">
+              <div class="w-10 shrink-0 text-xs text-gray-400 font-medium">600</div>
+              <div class="flex flex-1 gap-0.5">
+                <div class="flex-1 h-7 rounded-sm" style="background:#dc2626"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#ea580c"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#d97706"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#ca8a04"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#65a30d"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#16a34a"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#059669"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#0d9488"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#0891b2"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#0284c7"></div>
+              </div>
+            </div>
+            <div class="flex items-center gap-0.5 mb-0.5">
+              <div class="w-10 shrink-0 text-xs text-gray-400 font-medium">500</div>
+              <div class="flex flex-1 gap-0.5">
+                <div class="flex-1 h-7 rounded-sm" style="background:#ef4444"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#f97316"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#f59e0b"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#eab308"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#84cc16"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#22c55e"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#10b981"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#14b8a6"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#06b6d4"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#0ea5e9"></div>
+              </div>
+            </div>
+            <div class="flex items-center gap-0.5 mb-0.5">
+              <div class="w-10 shrink-0 text-xs text-gray-400 font-medium">400</div>
+              <div class="flex flex-1 gap-0.5">
+                <div class="flex-1 h-7 rounded-sm" style="background:#f87171"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#fb923c"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#fbbf24"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#facc15"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#a3e635"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#4ade80"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#34d399"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#2dd4bf"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#22d3ee"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#38bdf8"></div>
+              </div>
+            </div>
+            <div class="flex items-center gap-0.5 mb-0.5">
+              <div class="w-10 shrink-0 text-xs text-gray-400 font-medium">300</div>
+              <div class="flex flex-1 gap-0.5">
+                <div class="flex-1 h-7 rounded-sm" style="background:#fca5a5"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#fdba74"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#fcd34d"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#fde047"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#bef264"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#86efac"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#6ee7b7"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#5eead4"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#67e8f9"></div>
+                <div class="flex-1 h-7 rounded-sm" style="background:#7dd3fc"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- color section end -->
+<hr class=" text-gray-200">
+
+<!-- grid section start -->
+
+<section class="bg-white py-16 px-4 sm:px-6 lg:px-12">
+  <div class="max-w-7xl mx-auto">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+      <div class="border border-gray-200 rounded-2xl p-8 flex flex-col">
+
+        <div class="flex items-start gap-5 mb-6">
+          <div class="shrink-0">
+
+            <svg width="64" height="56" viewBox="0 0 64 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4" y="30" width="56" height="10" rx="2" stroke="#d1d5db" stroke-width="1.8" fill="none"/>
+              <rect x="8" y="21" width="48" height="10" rx="2" stroke="#d1d5db" stroke-width="1.8" fill="none"/>
+              <rect x="12" y="12" width="40" height="10" rx="2" stroke="#d1d5db" stroke-width="1.8" fill="none"/>
+            </svg>
+          </div>
+          <div>
+            <h2 class="text-2xl font-semibold text-gray-900 mb-2">CSS grid layout</h2>
+            <p class="text-gray-500 text-base leading-relaxed">
+              Using grid utilities directly in your HTML makes it so much easier to reason about complex layouts.
+            </p>
+          </div>
+        </div>
+
+
+        <div class="border border-gray-200 rounded-xl overflow-hidden flex-1">
+          <div class="px-5 py-3 border-b border-gray-100">
+            <span class="text-sm font-semibold text-gray-700">Browse properties</span>
+          </div>
+
+          <div class="grid grid-cols-3 grid-rows-2 gap-0.5 bg-gray-100 p-0.5">
+
+            <div class="row-span-2 relative overflow-hidden" style="min-height:260px;">
+              <img
+                src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=400&q=80"
+                alt="Treehouse"
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-blue from-black/60 via-transparent to-transparent"></div>
+              <span class="absolute bottom-3 left-3 text-white font-semibold text-sm drop-shadow">Treehouses</span>
+            </div>
+
+            <div class="relative overflow-hidden" style="min-height:128px;">
+              <img
+                src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=400&q=80"
+                alt="Mansions"
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+              <span class="absolute bottom-2 left-2 text-white font-semibold text-sm drop-shadow">Mansions</span>
+            </div>
+
+            <div class="relative overflow-hidden" style="min-height:128px;">
+              <img
+                src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=400&q=80"
+                alt="Lakefront cottages"
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+              <span class="absolute bottom-2 left-2 text-white font-semibold text-sm drop-shadow">Lakefront cottages</span>
+            </div>
+
+            <div class="col-span-2 relative overflow-hidden" style="min-height:128px;">
+              <img
+                src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&q=80"
+                alt="Designer homes"
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+              <span class="absolute bottom-2 left-2 text-white font-semibold text-sm drop-shadow">Designer homes</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="border border-gray-200 rounded-2xl p-8 flex flex-col">
+
+        <div class="flex items-start gap-5 mb-6">
+          <div class="shrink-0">
+
+            <svg width="64" height="56" viewBox="0 0 64 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <ellipse cx="38" cy="42" rx="18" ry="7" stroke="#d1d5db" stroke-width="1.8" fill="none"/>
+              <path d="M20 42 Q20 28 38 28 Q56 28 56 42" stroke="#d1d5db" stroke-width="1.8" fill="none"/>
+              <ellipse cx="38" cy="28" rx="18" ry="7" stroke="#d1d5db" stroke-width="1.8" fill="none"/>
+              <path d="M20 28 Q20 17 38 17 Q56 17 56 28" stroke="#d1d5db" stroke-width="1.8" fill="none"/>
+              <ellipse cx="38" cy="17" rx="18" ry="7" stroke="#d1d5db" stroke-width="1.8" fill="none"/>
+            </svg>
+          </div>
+          <div>
+            <h2 class="text-2xl font-semibold text-gray-900 mb-2">Transitions and animations</h2>
+            <p class="text-gray-500 text-base leading-relaxed">
+              Transitions that work the way you'd expect — throw a few utilities on an element and you're in business.
+            </p>
+          </div>
+        </div>
+
+
+        <div class="border border-gray-200 rounded-xl p-5 flex flex-col gap-5 flex-1">
+
+
+          <div class="flex items-center gap-4">
+
+            <div class="w-16 h-16 shrink-0 border border-gray-200 rounded-lg flex items-center justify-center bg-white">
+              <svg viewBox="0 0 40 40" width="36" height="36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <line x1="8" y1="32" x2="32" y2="8" stroke="#9ca3af" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="flex-1 min-w-0">
+              <p class="text-xs font-mono text-gray-500 mb-2">linear</p>
+              <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-lg shrink-0" style="background:#22d3ee;"></div>
+                <div class="flex-1 relative h-0.5 bg-gray-200 rounded-full">
+                  <div class="absolute left-0 top-1/2 -translate-y-1/2 w-2.5 h-2.5 rounded-full bg-gray-300 border border-white shadow"></div>
+                  <div class="absolute right-0 top-1/2 -translate-y-1/2 w-2.5 h-2.5 rounded-full bg-gray-300 border border-white shadow"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="flex items-center gap-4">
+            <div class="w-16 h-16 shrink-0 border border-gray-200 rounded-lg flex items-center justify-center bg-white">
+              <svg viewBox="0 0 40 40" width="36" height="36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 32 Q10 10 32 8" stroke="#9ca3af" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+              </svg>
+            </div>
+            <div class="flex-1 min-w-0">
+              <p class="text-xs font-mono text-gray-500 mb-2">ease-out</p>
+              <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-lg shrink-0" style="background:#c084fc;"></div>
+                <div class="flex-1 relative h-0.5 bg-gray-200 rounded-full">
+                  <div class="absolute left-0 top-1/2 -translate-y-1/2 w-2.5 h-2.5 rounded-full bg-gray-300 border border-white shadow"></div>
+                  <div class="absolute right-0 top-1/2 -translate-y-1/2 w-2.5 h-2.5 rounded-full bg-gray-300 border border-white shadow"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="flex items-center gap-4">
+            <div class="w-16 h-16 shrink-0 border border-gray-200 rounded-lg flex items-center justify-center bg-white">
+              <svg viewBox="0 0 40 40" width="36" height="36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 32 C10 32 12 8 20 20 C28 32 30 8 32 8" stroke="#9ca3af" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+              </svg>
+            </div>
+            <div class="flex-1 min-w-0">
+              <p class="text-xs font-mono text-gray-500 mb-2">ease-in-out</p>
+              <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-lg shrink-0" style="background:#f472b6;"></div>
+                <div class="flex-1 relative h-0.5 bg-gray-200 rounded-full">
+                  <div class="absolute left-0 top-1/2 -translate-y-1/2 w-2.5 h-2.5 rounded-full bg-gray-300 border border-white shadow"></div>
+                  <div class="absolute right-0 top-1/2 -translate-y-1/2 w-2.5 h-2.5 rounded-full bg-gray-300 border border-white shadow"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="flex items-center gap-4">
+            <div class="w-16 h-16 shrink-0 border border-gray-200 rounded-lg flex items-center justify-center bg-white">
+              <svg viewBox="0 0 40 40" width="36" height="36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 32 Q30 30 32 8" stroke="#9ca3af" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+              </svg>
+            </div>
+            <div class="flex-1 min-w-0">
+              <p class="text-xs font-mono text-gray-500 mb-2">ease-in</p>
+              <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-lg shrink-0" style="background:#818cf8;"></div>
+                <div class="flex-1 relative h-0.5 bg-gray-200 rounded-full">
+                  <div class="absolute left-0 top-1/2 -translate-y-1/2 w-2.5 h-2.5 rounded-full bg-gray-300 border border-white shadow"></div>
+                  <div class="absolute right-0 top-1/2 -translate-y-1/2 w-2.5 h-2.5 rounded-full bg-gray-300 border border-white shadow"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- grid section end -->
+
+<!-- chat section start -->
+<!-- Features Section -->
+<section class="py-16 px-4 bg-gray-50">
+  <div class="max-w-6xl mx-auto">
+
+    <!-- Top Feature Cards Row -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
+
+      <!-- Card 1: Cascade layers -->
+      <div class="bg-white rounded-2xl p-8 border border-gray-100 shadow-sm">
+        <div class="mb-5">
+          <!-- Stack icon SVG -->
+          <svg width="52" height="52" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="8" y="28" width="36" height="6" rx="3" stroke="#111827" stroke-width="2" fill="none"/>
+            <rect x="12" y="21" width="28" height="6" rx="3" stroke="#111827" stroke-width="2" fill="none"/>
+            <rect x="16" y="14" width="20" height="6" rx="3" stroke="#111827" stroke-width="2" fill="none"/>
+          </svg>
+        </div>
+        <h3 class="text-xl font-semibold text-gray-900 mb-3">Cascade layers</h3>
+        <p class="text-gray-500 text-base leading-relaxed">
+          Tailwind uses CSS layers so you don't have to worry about specificity issues.
+        </p>
+      </div>
+
+      <!-- Card 2: Logical properties -->
+      <div class="bg-white rounded-2xl p-8 border border-gray-100 shadow-sm">
+        <div class="mb-5">
+          <!-- Directions icon SVG -->
+          <svg width="52" height="52" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="26" cy="26" r="6" stroke="#111827" stroke-width="2" fill="none"/>
+            <circle cx="10" cy="26" r="4" stroke="#111827" stroke-width="2" fill="none"/>
+            <circle cx="42" cy="26" r="4" stroke="#111827" stroke-width="2" fill="none"/>
+            <circle cx="26" cy="10" r="4" stroke="#111827" stroke-width="2" fill="none"/>
+            <circle cx="26" cy="42" r="4" stroke="#111827" stroke-width="2" fill="none"/>
+            <line x1="14" y1="26" x2="20" y2="26" stroke="#111827" stroke-width="2"/>
+            <line x1="32" y1="26" x2="38" y2="26" stroke="#111827" stroke-width="2"/>
+            <line x1="26" y1="14" x2="26" y2="20" stroke="#111827" stroke-width="2"/>
+            <line x1="26" y1="32" x2="26" y2="38" stroke="#111827" stroke-width="2"/>
+          </svg>
+        </div>
+        <h3 class="text-xl font-semibold text-gray-900 mb-3">Logical properties</h3>
+        <p class="text-gray-500 text-base leading-relaxed">
+          Supporting multiple language text directions is no longer a nightmare.
+        </p>
+      </div>
+
+      <!-- Card 3: Container queries -->
+      <div class="bg-white rounded-2xl p-8 border border-gray-100 shadow-sm">
+        <div class="mb-5">
+          <!-- Container icon SVG -->
+          <svg width="52" height="52" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="8" y="14" width="36" height="24" rx="3" stroke="#111827" stroke-width="2" fill="none"/>
+            <rect x="14" y="20" width="10" height="12" rx="1.5" stroke="#111827" stroke-width="2" fill="none"/>
+            <rect x="28" y="20" width="10" height="12" rx="1.5" stroke="#111827" stroke-width="2" fill="none"/>
+          </svg>
+        </div>
+        <h3 class="text-xl font-semibold text-gray-900 mb-3">Container queries</h3>
+        <p class="text-gray-500 text-base leading-relaxed">
+          Tag an element as a container to let children adapt to changes in its size.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- Bottom Demo Cards Row -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+      <!-- Demo 1: Code editor - Cascade layers -->
+      <div class="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
+        <!-- Mac window bar -->
+        <div class="bg-gray-900 px-4 py-3 flex items-center gap-2">
+          <span class="w-3 h-3 rounded-full bg-red-500 inline-block"></span>
+          <span class="w-3 h-3 rounded-full bg-yellow-400 inline-block"></span>
+          <span class="w-3 h-3 rounded-full bg-green-500 inline-block"></span>
+        </div>
+        <!-- Code content -->
+        <div class="bg-gray-900 p-5 font-mono text-sm leading-relaxed overflow-x-auto">
+          <div class="flex gap-4 text-gray-500 text-xs mb-1">
+            <span class="w-4 text-right">1</span>
+            <span class="text-blue-400">@layer</span>
+            <span class="text-gray-300">theme, base, components, utilities;</span>
+          </div>
+          <div class="flex gap-4 text-gray-500 text-xs mb-1"><span class="w-4 text-right">2</span><span></span></div>
+          <div class="flex gap-4 text-gray-500 text-xs mb-1">
+            <span class="w-4 text-right">3</span>
+            <span class="text-blue-400">@layer</span>
+            <span class="text-gray-300">theme {</span>
+          </div>
+          <div class="flex gap-4 text-gray-500 text-xs mb-1">
+            <span class="w-4 text-right">4</span>
+            <span class="ml-4 text-purple-400">:root</span>
+            <span class="text-gray-300">{</span>
+          </div>
+          <div class="flex gap-4 text-gray-500 text-xs mb-1">
+            <span class="w-4 text-right">5</span>
+            <span class="ml-8 text-gray-500">/* Your theme variables */</span>
+          </div>
+          <div class="flex gap-4 text-gray-500 text-xs mb-1">
+            <span class="w-4 text-right">6</span>
+            <span class="ml-4 text-gray-300">}</span>
+          </div>
+          <div class="flex gap-4 text-gray-500 text-xs mb-1">
+            <span class="w-4 text-right">7</span>
+            <span class="text-gray-300">}</span>
+          </div>
+          <div class="flex gap-4 text-gray-500 text-xs mb-1"><span class="w-4 text-right">8</span><span></span></div>
+          <div class="flex gap-4 text-gray-500 text-xs mb-1">
+            <span class="w-4 text-right">9</span>
+            <span class="text-blue-400">@layer</span>
+            <span class="text-gray-300">base {</span>
+          </div>
+          <div class="flex gap-4 text-gray-500 text-xs mb-1">
+            <span class="w-4 text-right">10</span>
+            <span class="ml-4 text-gray-500">/* Preflight styles */</span>
+          </div>
+          <div class="flex gap-4 text-gray-500 text-xs mb-1">
+            <span class="w-4 text-right">11</span>
+            <span class="text-gray-300">}</span>
+          </div>
+          <div class="flex gap-4 text-gray-500 text-xs mb-1"><span class="w-4 text-right">12</span><span></span></div>
+          <div class="flex gap-4 text-gray-500 text-xs mb-1">
+            <span class="w-4 text-right">13</span>
+            <span class="text-blue-400">@layer</span>
+            <span class="text-gray-300">components {</span>
+          </div>
+          <div class="flex gap-4 text-gray-500 text-xs mb-1">
+            <span class="w-4 text-right">14</span>
+            <span class="ml-4 text-gray-500">/* Your custom components */</span>
+          </div>
+          <div class="flex gap-4 text-gray-500 text-xs">
+            <span class="w-4 text-right">15</span>
+            <span class="text-gray-300">}</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Demo 2: LTR / RTL UI -->
+      <div class="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
+        <div class="grid grid-cols-2 h-full">
+          <!-- LTR Side -->
+          <div class="border-r border-gray-100 p-4">
+            <span class="text-xs font-mono text-gray-400 mb-4 block">ltr</span>
+            <div class="space-y-3">
+              <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-full bg-gradient-to-br from-gray-700 to-gray-500 flex-shrink-0 flex items-center justify-center text-white text-xs font-medium">WW</div>
+                <div>
+                  <p class="text-sm font-semibold text-gray-900 leading-none mb-0.5">Will Winton</p>
+                  <p class="text-xs text-gray-400">Director of Operations</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-full bg-gradient-to-br from-amber-400 to-amber-600 flex-shrink-0 flex items-center justify-center text-white text-xs font-medium">KY</div>
+                <div>
+                  <p class="text-sm font-semibold text-gray-900 leading-none mb-0.5">Kristin Yardly</p>
+                  <p class="text-xs text-gray-400">Marketing Coordinator</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-full bg-gradient-to-br from-blue-400 to-blue-600 flex-shrink-0 flex items-center justify-center text-white text-xs font-medium">EC</div>
+                <div>
+                  <p class="text-sm font-semibold text-gray-900 leading-none mb-0.5">Emanual Cuccittini</p>
+                  <p class="text-xs text-gray-400">Staff Engineer</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-full bg-gradient-to-br from-pink-400 to-pink-600 flex-shrink-0 flex items-center justify-center text-white text-xs font-medium">KS</div>
+                <div>
+                  <p class="text-sm font-semibold text-gray-900 leading-none mb-0.5">Kiara Smith</p>
+                  <p class="text-xs text-gray-400">VP of Engineering</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- RTL Side -->
+          <div class="p-4" dir="rtl">
+            <span class="text-xs font-mono text-gray-400 mb-4 block">rtl</span>
+            <div class="space-y-3">
+              <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-full bg-gradient-to-br from-teal-400 to-teal-600 flex-shrink-0 flex items-center justify-center text-white text-xs font-medium">سأ</div>
+                <div>
+                  <p class="text-sm font-semibold text-gray-900 leading-none mb-0.5">سارة أحمد</p>
+                  <p class="text-xs text-gray-400">مديرة مشاريع</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-full bg-gradient-to-br from-purple-400 to-purple-600 flex-shrink-0 flex items-center justify-center text-white text-xs font-medium">عم</div>
+                <div>
+                  <p class="text-sm font-semibold text-gray-900 leading-none mb-0.5">علي محمد</p>
+                  <p class="text-xs text-gray-400">مطور برمجيات</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-full bg-gradient-to-br from-orange-400 to-orange-600 flex-shrink-0 flex items-center justify-center text-white text-xs font-medium">خع</div>
+                <div>
+                  <p class="text-sm font-semibold text-gray-900 leading-none mb-0.5">خالد عمر</p>
+                  <p class="text-xs text-gray-400">مصمم واجهات المستخدم</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-full bg-gradient-to-br from-red-400 to-red-600 flex-shrink-0 flex items-center justify-center text-white text-xs font-medium">نر</div>
+                <div>
+                  <p class="text-sm font-semibold text-gray-900 leading-none mb-0.5">نور رشيد</p>
+                  <p class="text-xs text-gray-400">محلل بيانات</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Demo 3: Code editor - Container queries -->
+      <div class="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
+        <div class="bg-gray-900 px-4 py-3 flex items-center gap-2">
+          <span class="w-3 h-3 rounded-full bg-red-500 inline-block"></span>
+          <span class="w-3 h-3 rounded-full bg-yellow-400 inline-block"></span>
+          <span class="w-3 h-3 rounded-full bg-green-500 inline-block"></span>
+        </div>
+        <div class="bg-gray-900 p-5 font-mono text-sm leading-relaxed overflow-x-auto">
+          <div class="flex gap-4 text-gray-500 text-xs mb-1">
+            <span class="w-4 text-right">1</span>
+            <span class="text-gray-300">&lt;<span class="text-blue-400">div</span> <span class="text-green-400">class</span>=<span class="text-amber-300">"@container"</span>&gt;</span>
+          </div>
+          <div class="flex gap-4 text-gray-500 text-xs mb-1">
+            <span class="w-4 text-right">2</span>
+            <span class="ml-4 text-gray-300">&lt;<span class="text-blue-400">div</span> <span class="text-green-400">class</span>=<span class="text-amber-300">"grid grid-cols-1 @sm:grid-cols-2"</span>&gt;</span>
+          </div>
+          <div class="flex gap-4 text-gray-500 text-xs mb-1">
+            <span class="w-4 text-right">3</span>
+            <span class="ml-8 text-gray-300">&lt;<span class="text-blue-400">img</span></span>
+          </div>
+          <div class="flex gap-4 text-gray-500 text-xs mb-1">
+            <span class="w-4 text-right">4</span>
+            <span class="ml-10 text-green-400">src</span><span class="text-gray-300">=<span class="text-amber-300">"/img/photo-1.jpg"</span></span>
+          </div>
+          <div class="flex gap-4 text-gray-500 text-xs mb-1">
+            <span class="w-4 text-right">5</span>
+            <span class="ml-10 text-green-400">class</span><span class="text-gray-300">=<span class="text-amber-300">"aspect-square @sm:aspect-3/2 object-cover"</span></span>
+          </div>
+          <div class="flex gap-4 text-gray-500 text-xs mb-1">
+            <span class="w-4 text-right">6</span>
+            <span class="ml-8 text-gray-300">/&gt;</span>
+          </div>
+          <div class="flex gap-4 text-gray-500 text-xs mb-1">
+            <span class="w-4 text-right">7</span>
+            <span class="ml-8 text-gray-300">&lt;<span class="text-blue-400">img</span></span>
+          </div>
+          <div class="flex gap-4 text-gray-500 text-xs mb-1">
+            <span class="w-4 text-right">8</span>
+            <span class="ml-10 text-green-400">src</span><span class="text-gray-300">=<span class="text-amber-300">"/img/photo-2.jpg"</span></span>
+          </div>
+          <div class="flex gap-4 text-gray-500 text-xs mb-1">
+            <span class="w-4 text-right">9</span>
+            <span class="ml-10 text-green-400">class</span><span class="text-gray-300">=<span class="text-amber-300">"aspect-square @sm:aspect-3/2 object-cover"</span></span>
+          </div>
+          <div class="flex gap-4 text-gray-500 text-xs mb-1">
+            <span class="w-4 text-right">10</span>
+            <span class="ml-8 text-gray-300">/&gt;</span>
+          </div>
+          <div class="flex gap-4 text-gray-500 text-xs mb-1">
+            <span class="w-4 text-right">11</span>
+            <span class="ml-8 text-gray-300">&lt;<span class="text-blue-400">img</span></span>
+          </div>
+          <div class="flex gap-4 text-gray-500 text-xs mb-1">
+            <span class="w-4 text-right">12</span>
+            <span class="ml-10 text-green-400">src</span><span class="text-gray-300">=<span class="text-amber-300">"/img/photo-3.jpg"</span></span>
+          </div>
+          <div class="flex gap-4 text-gray-500 text-xs mb-1">
+            <span class="w-4 text-right">13</span>
+            <span class="ml-10 text-green-400">class</span><span class="text-gray-300">=<span class="text-amber-300">"aspect-square @sm:aspect-3/2 object-cover"</span></span>
+          </div>
+          <div class="flex gap-4 text-gray-500 text-xs mb-1">
+            <span class="w-4 text-right">14</span>
+            <span class="ml-8 text-gray-300">/&gt;</span>
+          </div>
+          <div class="flex gap-4 text-gray-500 text-xs">
+            <span class="w-4 text-right">15</span>
+            <span class="ml-4 text-gray-300">&lt;/<span class="text-blue-400">div</span>&gt;</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- chat section end -->
+
+<!-- 3d tranformation section start -->
+<section class="py-16 px-4 bg-gray-50">
+  <div class="max-w-6xl mx-auto">
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+
+      <div class="bg-white rounded-2xl p-8 border border-gray-100 shadow-sm">
+        <div class="flex items-start gap-6">
+          <div class="flex-shrink-0">
+            <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="10" y="22" width="44" height="30" rx="4" stroke="#111827" stroke-width="2" fill="none"/>
+              <rect x="14" y="16" width="36" height="30" rx="4" stroke="#111827" stroke-width="2" fill="none"/>
+              <rect x="18" y="10" width="28" height="30" rx="4" stroke="#111827" stroke-width="2" fill="none"/>
+              <path d="M22 32 L30 24 L36 30 L42 22" stroke="#111827" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-xl font-semibold text-gray-900 mb-3">Gradients</h3>
+            <p class="text-gray-500 text-base leading-relaxed">
+              No need to remember that complicated gradient syntax — create silky-smooth gradients with just a few utility classes.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl p-8 border border-gray-100 shadow-sm">
+        <div class="flex items-start gap-6">
+          <div class="flex-shrink-0">
+            <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="10" y="18" width="34" height="28" rx="3" stroke="#111827" stroke-width="2" fill="none"/>
+              <rect x="20" y="10" width="34" height="28" rx="3" stroke="#111827" stroke-width="1.5" stroke-dasharray="4 3" fill="none"/>
+              <line x1="10" y1="18" x2="20" y2="10" stroke="#111827" stroke-width="1.5" stroke-dasharray="4 3"/>
+              <line x1="44" y1="18" x2="54" y2="10" stroke="#111827" stroke-width="1.5" stroke-dasharray="4 3"/>
+              <line x1="10" y1="46" x2="20" y2="38" stroke="#111827" stroke-width="1.5" stroke-dasharray="4 3"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-xl font-semibold text-gray-900 mb-3">3D transforms</h3>
+            <p class="text-gray-500 text-base leading-relaxed">
+              Sometimes two dimensions aren't enough. Scale, rotate, and translate any element in 3D space to add a touch of depth.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+      <div class="bg-white rounded-2xl p-8 border border-gray-100 shadow-sm">
+        <p class="text-sm font-medium text-gray-400 tracking-wide mb-3">Power Meets Precision</p>
+        <h2 class="text-3xl font-bold text-gray-900 leading-tight mb-4">
+          Redefining real-time performance
+        </h2>
+        <p class="text-gray-500 text-base leading-relaxed mb-8">
+          Our next-generation rendering engine delivers unmatched speed and efficiency, empowering creators to push boundaries like never before.
+        </p>
+
+        <div class="mb-6">
+          <div class="flex justify-between items-center mb-2">
+            <span class="text-sm text-gray-700 font-medium">Render time performance</span>
+            <span class="text-xl font-bold text-gray-900">6.4x</span>
+          </div>
+          <div class="w-full bg-gray-100 rounded-full h-2.5">
+            <div class="h-2.5 rounded-full bg-gradient-to-r from-green-400 to-cyan-400" style="width: 88%"></div>
+          </div>
+        </div>
+
+        <div class="mb-6">
+          <div class="flex justify-between items-center mb-2">
+            <span class="text-sm text-gray-700 font-medium">Real-time frame rate</span>
+            <span class="text-xl font-bold text-gray-900">4.2x</span>
+          </div>
+          <div class="w-full bg-gray-100 rounded-full h-2.5">
+            <div class="h-2.5 rounded-full bg-gradient-to-r from-pink-500 via-orange-400 to-yellow-400" style="width: 66%"></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="flex justify-between items-center mb-2">
+            <span class="text-sm text-gray-700 font-medium">Multi-platform build time</span>
+            <span class="text-xl font-bold text-gray-900">2.7x</span>
+          </div>
+          <div class="w-full bg-gray-100 rounded-full h-2.5">
+            <div class="h-2.5 rounded-full bg-gradient-to-r from-blue-500 to-purple-500" style="width: 42%"></div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="bg-gray-100 rounded-2xl border border-gray-100 shadow-sm flex items-center justify-center p-8 min-h-64">
+        <div class="bg-white rounded-2xl shadow-md overflow-hidden w-64 h-72 rotate-3 transform">
+
+          <div class="w-full h-full bg-gradient-to-br from-gray-300 via-gray-200 to-gray-400 flex items-center justify-center">
+            <svg viewBox="0 0 120 140" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-48 h-48 opacity-60">
+                
+              <ellipse cx="60" cy="48" rx="28" ry="28" fill="#9CA3AF"/>
+              <ellipse cx="60" cy="115" rx="46" ry="35" fill="#9CA3AF"/>
+            </svg>
+            <img src="src/Images/3d-transforms.02bsrv~jiqeb9.jpeg" alt="">
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- 3d tranformation section end -->
+
+<!-- vs code sec start -->
+
+<section class="w-full bg-white py-12 px-4 sm:px-6 lg:px-10">
+  <div class="mx-auto max-w-7xl rounded-3xl border border-gray-200 bg-[#0f1117] p-4 shadow-2xl">
+
+    <!-- Top -->
+    <div class="grid grid-cols-1 gap-4 lg:grid-cols-2">
+
+      <!-- Left Panel -->
+      <div class="rounded-xl border border-gray-700 bg-[#1b1d26] overflow-hidden">
+
+        <!-- Tabs -->
+        <div class="flex items-center gap-2 border-b border-gray-700 bg-[#232530] px-4 py-3 text-sm">
+
+          <span class="rounded bg-gray-700 px-3 py-1 text-white">
+            index.html
+          </span>
+
+          <span class="text-gray-400">
+            app.css
+          </span>
+
+          <span class="text-gray-400">
+            package.json
+          </span>
+
+        </div>
+
+        <!-- Code -->
+        <pre class="overflow-x-auto p-5 text-sm leading-7 text-gray-300">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport"
+  content="width=device-width"&gt;
+
+  &lt;title&gt;Tailwind&lt;/title&gt;
+
+  &lt;link rel="stylesheet"
+  href="/build.css"&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+  &lt;button
+  class="bg-blue-500
+  px-4 py-3
+  text-white"&gt;
+
+  Button
+
+  &lt;/button&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+        </pre>
+
+      </div>
+
+      <!-- Right Panel -->
+      <div class="rounded-xl border border-gray-700 bg-[#1b1d26] overflow-hidden">
+
+        <!-- Tab -->
+        <div class="border-b border-gray-700 bg-[#232530] px-4 py-3">
+
+          <span class="rounded bg-gray-700 px-3 py-1 text-sm text-white">
+            build.css
+          </span>
+
+        </div>
+
+        <!-- CSS -->
+        <pre class="overflow-x-auto p-5 text-sm leading-7 text-gray-300">
+.px-4{
+ padding-inline:1rem;
+}
+
+.py-3{
+ padding-block:.75rem;
+}
+
+.text-white{
+ color:#fff;
+}
+
+.hover\:bg-blue-400:hover{
+ background:#60a5fa;
+}
+        </pre>
+
+      </div>
+
+    </div>
+
+    <!-- Terminal -->
+    <div class="mt-4 rounded-xl border border-gray-700 bg-[#1b1d26] overflow-hidden">
+
+      <div class="border-b border-gray-700 bg-[#232530] px-4 py-3">
+
+        <span class="rounded bg-gray-700 px-3 py-1 text-sm text-white">
+          Terminal
+        </span>
+
+      </div>
+
+      <div class="space-y-2 p-5 text-sm text-gray-400">
+
+        <p>Done in 425μs</p>
+        <p>Done in 451μs</p>
+        <p>Done in 940μs</p>
+        <p>Done in 2ms</p>
+        <p>Done in 1ms</p>
+
+        <p class="font-semibold text-white">
+          Done in 993μs
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+<hr class=" mb-20 text-gray-200">
+<p class="md:ml-13 md:text-sm mt-40 ml-3 text-gray-300 ">text-4xl text-gray-950 tracking-tighter</p>
+<hr class=" text-gray-200">
+<h1 class="md:ml-13 md:text-4xl font-semibold ml-4 text-2xl tracking-tighter">Build whatever you want, <br> without touching your CSS file.</h1>
+<hr class=" text-gray-200">
+<p class="md:ml-13 md:text-sm mt-5 ml-3 text-gray-300 ">text-base text-gray-950</p>
+<hr class=" text-gray-200">
+<p class="md:ml-13 ml-3 text-gray-800">Because Tailwind is so low-level, it never encourages you to design the same site twice. Some of <br>
+your favorite sites are built with Tailwind, and you probably had no idea.</p>
+<hr class=" text-gray-200">
+<br>
+<hr class=" text-gray-200 mt-13">
+
+<div class="flex p-5">
+   <div class="p-2 bg-gray-100">
+     <img class="rounded-2xl" src="src/Images/last-baner.png" alt="">
+   </div>
+</div>
+<!-- footer section start -->
+
+<footer class=" mt-36 border-t border-gray-200 bg-white">
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-16">
+
+        <!-- Links -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-y-12 gap-x-10">
+
+            <!-- Column 1 -->
+            <div>
+                <h3 class="text-lg font-semibold text-gray-900 mb-6">
+                    Tailwind CSS
+                </h3>
+
+                <ul class="space-y-5 text-gray-600">
+                    <li><a href="#" class="hover:text-black transition">Documentation</a></li>
+                    <li><a href="#" class="hover:text-black transition">Playground</a></li>
+                    <li><a href="#" class="hover:text-black transition">Blog</a></li>
+                    <li><a href="#" class="hover:text-black transition">Showcase</a></li>
+                    <li><a href="#" class="hover:text-black transition">Sponsor</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 2 -->
+            <div>
+                <h3 class="text-lg font-semibold text-gray-900 mb-6">
+                    Tailwind Plus
+                </h3>
+
+                <ul class="space-y-5 text-gray-600">
+                    <li><a href="#" class="hover:text-black transition">UI Blocks</a></li>
+                    <li><a href="#" class="hover:text-black transition">Templates</a></li>
+                    <li><a href="#" class="hover:text-black transition">UI Kit</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3 -->
+            <div>
+                <h3 class="text-lg font-semibold text-gray-900 mb-6">
+                    Resources
+                </h3>
+
+                <ul class="space-y-5 text-gray-600">
+                    <li><a href="#" class="hover:text-black transition">Refactoring UI</a></li>
+                    <li><a href="#" class="hover:text-black transition">Headless UI</a></li>
+                    <li><a href="#" class="hover:text-black transition">Heroicons</a></li>
+                    <li><a href="#" class="hover:text-black transition">Hero Patterns</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4 -->
+            <div>
+                <h3 class="text-lg font-semibold text-gray-900 mb-6">
+                    Community
+                </h3>
+
+                <ul class="space-y-5 text-gray-600">
+                    <li><a href="#" class="hover:text-black transition">GitHub</a></li>
+                    <li><a href="#" class="hover:text-black transition">Discord</a></li>
+                    <li><a href="#" class="hover:text-black transition">X</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Bottom -->
+        <div class="mt-16 pt-8 border-t border-gray-200 flex flex-col md:flex-row items-center justify-between gap-6">
+
+            <!-- Theme Switch -->
+            <div class="flex items-center gap-3">
+
+                <button class="w-11 h-11 border border-gray-300 rounded-full flex items-center justify-center hover:bg-gray-100 transition">
+                    <i class="ri-computer-line text-lg"></i>
+                </button>
+
+                <button class="w-11 h-11 border border-gray-300 rounded-full flex items-center justify-center hover:bg-gray-100 transition">
+                    <i class="ri-sun-line text-lg"></i>
+                </button>
+
+                <button class="w-11 h-11 border border-gray-300 rounded-full flex items-center justify-center hover:bg-gray-100 transition">
+                    <i class="ri-moon-line text-lg"></i>
+                </button>
+
+            </div>
+
+            <!-- Copyright -->
+            <div class="text-sm text-gray-500 text-center md:text-right">
+                Copyright © 2026 Tailwind Labs Inc.
+                <span class="mx-2">·</span>
+                <a href="#" class="hover:text-black">
+                    Trademark Policy
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+<!-- footer section end -->
+
+
+</body>
+</html>
